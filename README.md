@@ -1,9 +1,9 @@
 this is vibecoded app builder built with base44. there will only be one release and it will be updated with each new version, you cannot use old versions as i cant figure that out yet ): 
 it is a visual app builder and prototyping platform for designing, animating, and publishing interactive user interface screens. local-first file saving, and cloud collaboration features.
 
-### This app is meant for desktop use! i made a mobile version, but it may have issues, as its not really tested. Check releases.
+## Mobile support has been added since version 5.0! Im working on improving and making it easy to use. Check update logs!
 
-### The exe file is made using Nativefier, so there may be a bunch of problems. Let me know! i also made a linux version using Appnativefier, but i havent tested it. You can download the appimage in releases.
+### The exe file is made using Nativefier, so there may be a bunch of problems. Let me know.
 
 #### Suggestions now available! View on web or install the exe and suggest me something!
 
